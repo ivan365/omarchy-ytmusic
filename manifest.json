@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.ivan365.ytmusic",
+  "name": "YouTube Music",
+  "version": "1.0.0",
+  "author": "ivan365",
+  "license": "MIT",
+  "description": "Standalone YouTube Music bar widget and popup player for Omarchy with search, account playlists, queue, cover art, seek, and volume controls.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "YouTube Music",
+    "description": "Compact YouTube Music player popup with account playlists, search, and queue",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "centerEnd",
+    "defaults": {
+      "showTitle": true,
+      "maxLabelWidth": 150
+    },
+    "schema": [
+      {
+        "key": "showTitle",
+        "type": "bool",
+        "label": "Show current track title in bar",
+        "defaultValue": true
+      },
+      {
+        "key": "maxLabelWidth",
+        "type": "number",
+        "label": "Max bar title width (px)",
+        "defaultValue": 150
+      }
+    ]
+  }
+}
